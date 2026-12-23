@@ -3,11 +3,7 @@
 A full-stack **Retrieval-Augmented Generation (RAG)** application built with the MERN stack. Sign up, upload documents (PDF, TXT, Markdown), then ask questions and get answers grounded in your document content.
 
 **Live demo:** [https://do-chat-alpha.vercel.app](https://do-chat-alpha.vercel.app)  
-<<<<<<< HEAD
-**GitHub:** [https://github.com/VarshaPulikanti/DoChat](https://github.com/chetanyadav256/DoChat)
-=======
-**GitHub:** [https://github.com/chetanyadav256/DoChat](https://github.com/VarshaPulikanti/DoChat)
->>>>>>> 76d863a (Update README documentation)
+**GitHub:** [chetanyadav256/DoChat](https://github.com/chetanyadav256/DoChat)
 
 **Free local embeddings + Gemini for answers.** No paid embedding API needed.
 
@@ -297,7 +293,7 @@ DocChat needs **4 pieces**:
 #### 2. ChromaDB on Render
 
 1. [Render Dashboard](https://dashboard.render.com) → **New** → **Web Service**
-2. Connect repo [VarshaPulikanti/DoChat](https://github.com/VarshaPulikanti/DoChat)
+2. Connect repo [chetanyadav256/DoChat](https://github.com/chetanyadav256/DoChat)
 3. **Root Directory:** leave blank
 4. **Runtime:** Docker
 5. **Dockerfile Path:** `docker/chroma.Dockerfile`
