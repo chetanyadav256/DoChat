@@ -3,7 +3,11 @@
 A full-stack **Retrieval-Augmented Generation (RAG)** application built with the MERN stack. Sign up, upload documents (PDF, TXT, Markdown), then ask questions and get answers grounded in your document content.
 
 **Live demo:** [https://do-chat-alpha.vercel.app](https://do-chat-alpha.vercel.app)  
+<<<<<<< HEAD
 **GitHub:** [https://github.com/VarshaPulikanti/DoChat](https://github.com/chetanyadav256/DoChat)
+=======
+**GitHub:** [https://github.com/chetanyadav256/DoChat](https://github.com/VarshaPulikanti/DoChat)
+>>>>>>> 76d863a (Update README documentation)
 
 **Free local embeddings + Gemini for answers.** No paid embedding API needed.
 
